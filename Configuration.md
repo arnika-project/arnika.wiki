@@ -14,7 +14,7 @@ NOTE: This is not a bug in Arnika. Such behavior could be caused by the QKDN arc
 
 To mitigate this, we recommend using a longer interval on the BACKUP node than on the MASTER node. The MASTER node should have a shorter interval to ensure timely key updates, while the BACKUP node can afford to wait a bit longer.
 
-With Version v0.2.2 we have implemented a new configuration option `KMS_HTTP_TIMEOUT` to independently set a timeout for the KMS HTTP requests. This could be useful for fine tuning to prevent the Arnika node from waiting too long for a response.
+With Version v0.2.2 we have implemented a new configuration option `KMS_HTTP_TIMEOUT` to independently set a timeout for the KMS HTTP requests. This could be useful for fine tuning and to prevent the Arnika node from waiting too long for a response.
 
 Interval on Alice (MASTER) should be set to `120s`, which is the default re-key interval for WireGuard. This ensures that the key updates are timely and consistent with the WireGuard protocol.
 
