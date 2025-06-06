@@ -23,7 +23,7 @@ Interval lower that 120 seconds are possible but does not make much sense as the
 Interval can be set to any value, even to something like "0.001s" eg. to stress-test the KMS server, but this is not recommended for production use.
 
 
-### Alice (MASTER)
+## Alice (MASTER)
 
 ```bash
 INTERVAL="120s"
@@ -39,7 +39,7 @@ WIREGUARD_PEER_PUBLIC_KEY="<BOB_WIREGUARD_PUBLIC_KEY>"
 PQC_PSK_FILE="/opt/rosenpass/key_out/pqc_psk"
 ```
 
-### Bob (BACKUP)
+## Bob (BACKUP)
 
 Recommentation: Use a longer interval on Bob to prevent MASTER/BACKUP flapping in case of delays in KMS key retrieval. The recommended interval is `137s`, which includes the Alice interval, Alice's KMS HTTP timeout, and a safety margin.
 
