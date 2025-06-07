@@ -1,4 +1,6 @@
-# Welcome to the Project Wiki
+# Welcome to the **Arnika** Project Wiki
 
 
-[[Configuration]]
+## Table of Contents
+
+[[Configuration]] - Arnika configuration examples and recommendations
