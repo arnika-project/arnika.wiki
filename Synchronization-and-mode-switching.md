@@ -1,7 +1,8 @@
 # Arnika internals – synchronization and mode switching
 
 
-<img width=80% alt="Arnika-functions-desc" src="https://github.com/user-attachments/assets/d5afbdec-4a2f-4cc3-aedb-6e1b57c39fd2" />
+<img width="60%" alt="Arnika-functions-20251211-function-vert" src="https://github.com/user-attachments/assets/6cf69224-8196-44ff-abab-127a1005f4f5" />
+
 
 
 ### Arnika Master mode:
