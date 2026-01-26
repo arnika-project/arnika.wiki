@@ -1,7 +1,7 @@
 # Arnika internals – synchronization and mode switching
 
 
-<img width="60%" alt="Arnika-functions-20251211-function-vert" src="https://github.com/user-attachments/assets/6cf69224-8196-44ff-abab-127a1005f4f5" />
+<img width="80%" alt="Arnika-functions-20251211-function-vert" src="https://github.com/user-attachments/assets/6cf69224-8196-44ff-abab-127a1005f4f5" />
 
 
 
